@@ -1,0 +1,251 @@
+:root {
+    color-scheme: dark;
+    --fundo: #030712;
+    --card: #050f1f;
+    --borda: #12233f;
+    --azul: #2f8cff;
+    --verde: #34b76f;
+    --verm: #f04752;
+    --cinza: #8b98ad
+    --lilás: 
+
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+[hidden] {
+    display: none !important
+}
+
+body {
+    background: var(--fundo);
+    color: #eef2f8;
+    font: 15px system-ui, sans-serif;
+    padding: 16px
+}
+
+main {
+    max-width: 1200px;
+    margin: auto
+}
+
+p,
+small {
+    color: var(--cinza)
+}
+
+button,
+input,
+select {
+    font: inherit;
+    color: inherit
+}
+
+button {
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 9px 14px
+}
+
+.azul {
+    background: var(--azul);
+    border-color: var(--azul);
+    color: #fff
+}
+
+.verde {
+    color: var(--verde)
+}
+
+.vermelho {
+    color: var(--verm)
+}
+
+#login {
+    background-image: ;
+    text-align: center;
+    margin-top: 25vh;
+    display: grid;
+    gap: 12px;
+    justify-items: center
+    
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px
+}
+
+.acoes {
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+nav,
+.cards>div,
+ul {
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: 16px
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    overflow-x: auto
+}
+
+nav button {
+    border: 0
+}
+
+#meses {
+    display: flex;
+    flex: 1;
+    justify-content: space-around
+}
+
+#meses .ativo {
+    background: var(--azul)
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 20px 0
+}
+
+.cards>div {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.cards strong {
+    font-size: 26px
+}
+
+ul {
+    list-style: none
+}
+
+li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    border-bottom: 1px solid var(--borda)
+}
+
+li:last-child {
+    border: 0
+}
+
+.info {
+    flex: 1;
+    min-width: 160px
+}
+
+.info small {
+    display: block
+}
+
+.tag {
+    font-size: 11px;
+    background: #0b2147;
+    color: var(--azul);
+    padding: 2px 8px;
+    border-radius: 9px;
+    margin-left: 6px
+}
+
+.tag.fix {
+    background: #0a2a22;
+    color: var(--verde)
+}
+
+dialog {
+    margin: auto;
+    width: min(560px, 94vw);
+    background: var(--fundo);
+    color: inherit;
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    padding: 24px
+}
+
+dialog::backdrop {
+    background: #000b
+}
+
+form {
+    display: grid;
+    gap: 16px
+}
+
+label {
+    display: grid;
+    gap: 6px
+}
+
+input,
+select {
+    width: 100%;
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 10px
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--azul)
+}
+
+.duas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+.repetir {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 16px
+}
+
+.repetir small {
+    display: block
+}
+
+.repetir input {
+    width: 22px;
+    height: 22px
+}
+
+#fechar {
+    justify-self: end;
+    border: 0
+}
+
+.salvar {
+    justify-self: end
+}

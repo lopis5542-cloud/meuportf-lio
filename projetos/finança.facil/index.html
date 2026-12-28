@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financeiro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="login" hidden>
+  <h1 >Financeiro</h1>
+  <p>Acompanhe seu dinheiro sem complicação.</p>
+  <button id="entrar" class="azul">Entrar com Google</button>
+</section>
+
+<main id="app" hidden>
+  <header>
+    <div><h1>Financeiro</h1><p>Acompanhe seu dinheiro sem complicação.</p></div>
+    <div class="acoes"><button id="nova" class="azul">+ Nova movimentação</button><button id="sair">Sair</button></div>
+  </header>
+  <nav><button id="antes">‹</button><b id="ano"></b><button id="depois">›</button><div id="meses"></div></nav>
+  <div class="cards">
+    <div><span class="verde">↗</span><small>Entradas</small><strong id="tEnt" class="verde"></strong></div>
+    <div><span class="vermelho">↙</span><small>Despesas a pagar</small><strong id="tPagar" class="vermelho"></strong><small id="tPago"></small></div>
+    <div><span class="verde">▣</span><small id="rotSaldo"></small><strong id="tSaldo"></strong></div>
+  </div>
+  <ul id="lista"></ul>
+</main>
+
+<dialog id="modal">
+  <form id="form">
+    <button type="button" id="fechar">✕</button>
+    <h2 id="tituloModal">Nova movimentação</h2>
+    <label>Tipo<select name="tipo"><option value="despesa">Despesa</option><option value="entrada">Entrada</option></select></label>
+    <label>Descrição<input name="desc" required maxlength="60"></label>
+    <div class="duas">
+      <label>Valor<input name="valor" type="number" step="0.01" min="0.01" required></label>
+      <label>Dia do mês<input name="dia" type="number" min="1" max="31" value="1" required></label>
+    </div>
+    <label>Categoria<input name="cat" value="Geral" maxlength="30"></label>
+    <label class="repetir"><span>Repetir movimentação?<small>Aparece em todos os meses do período.</small></span><input type="checkbox" name="repetir"></label>
+    <label id="campoAte" hidden>Repetir até<input type="month" name="ate"></label>
+    <button class="azul salvar">Salvar</button>
+  </form>
+</dialog>
+<script type="module" src="script.js"></script>
+</body>
+</html>

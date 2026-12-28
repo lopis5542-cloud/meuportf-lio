@@ -1,0 +1,20 @@
+COMO PUBLICAR
+
+1. Entre em console.firebase.google.com e crie um projeto.
+2. Adicione um app da Web (ícone </>). Copie o firebaseConfig e cole no começo do script.js.
+3. Authentication > Método de login > ative "Google".
+4. Firestore Database > Criar banco (modo de produção). Na aba "Regras", cole e publique:
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /usuarios/{uid}/{documento=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
+
+5. Publique a pasta com index.html, style.css e script.js (ex.: app.netlify.com/drop).
+6. No Firebase: Authentication > Configurações > Domínios autorizados > adicione o endereço do seu site (sem https://).
+
+Obs.: abrir o index.html direto do arquivo não funciona; o site precisa estar publicado ou em um servidor local.
